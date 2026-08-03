@@ -1,3 +1,5 @@
+BEWARE!!! A new "toolset" sends your ENTIRE flash to their site for "verification". They claim to use the exploit from ps3toolset.com but seem to think that it is ROP-based...it is not! Use the websites and tools below for SAFE jailbreaking!
+
 Visit [ps3xploit.me](http://www.ps3xploit.me/) for official PS3HEN.
 
 Visit [ps3toolset.com](https://www.ps3toolset.com) for official BGToolset.
